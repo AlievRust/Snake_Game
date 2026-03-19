@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+src/snake/__init__.py
+src/snake/food.py
+src/snake/game.py
+src/snake/leaderboard.py
+src/snake/main.py
+src/snake/snake.py
+src/snake_game.egg-info/PKG-INFO
+src/snake_game.egg-info/SOURCES.txt
+src/snake_game.egg-info/dependency_links.txt
+src/snake_game.egg-info/requires.txt
+src/snake_game.egg-info/top_level.txt
+tests/test_smoke.py

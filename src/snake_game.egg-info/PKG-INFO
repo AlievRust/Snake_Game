@@ -1,0 +1,40 @@
+Metadata-Version: 2.4
+Name: snake-game
+Version: 0.1.0
+Summary: A simple snake game implementation
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: pygame>=2.5.0
+
+# Snake Game
+
+A simple snake game implementation.
+
+## Project Structure
+
+- `AGENTS.md` - Agent documentation
+- `openspec/` - Open specifications
+  - `project.md` - Project specification
+- `changes/` - Change logs
+- `archive/` - Archived files
+- `specs/` - Additional specifications
+- `src/` - Source code
+  - `snake/` - Snake game package
+    - `__init__.py` - Package initialization
+    - `game.py` - Game implementation
+- `tests/` - Test files
+  - `test_smoke.py` - Smoke tests
+- `pyproject.toml` - Project configuration
+- `README.md` - This file
+
+## Installation
+
+```bash
+pip install -e .
+```
+
+## Running Tests
+
+```bash
+pytest
+```
