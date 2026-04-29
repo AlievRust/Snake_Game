@@ -46,12 +46,63 @@ The game features dynamic speed that increases with your score:
 
 ## Installation
 
-```bash
-pip install -e .
+Requires Python 3.10 or newer.
+
+### First run on Windows PowerShell
+
+From the project directory:
+
+```powershell
+cd C:\Users\xrust\YandexDisk\Neuro\Pet_projects\Snake
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -e .
+python -m snake.main
+```
+
+If PowerShell blocks virtual environment activation, run:
+
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+```
+
+Then close and reopen PowerShell, activate the environment again, and start the game:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+python -m snake.main
+```
+
+### If `.venv` already exists
+
+```powershell
+cd C:\Users\xrust\YandexDisk\Neuro\Pet_projects\Snake
+.\.venv\Scripts\Activate.ps1
+python -m snake.main
+```
+
+You can also start the game without activating the environment:
+
+```powershell
+.\.venv\Scripts\python.exe -m snake.main
+```
+
+## Controls
+
+- Move: arrow keys or WASD
+- Restart after game over: SPACE
+- Exit: ESC or close the game window
+
+## Updating Dependencies
+
+Run this after changing dependencies in `pyproject.toml`:
+
+```powershell
+python -m pip install -e .
 ```
 
 ## Running Tests
 
-```bash
+```powershell
 pytest
 ```
